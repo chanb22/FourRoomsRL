@@ -26,7 +26,7 @@ def main():
     learningRate = 0.2 # Alpha - higher means faster convergence at expense of instability
     discountFactor = 0.8 # Gamma - higher prefers long-term reward, lower prefers short-term reward
     explorationRate = 0.1 # Epsilon - higher means more exploration and less exploitation (decay is not used)
-    numEpochs = 1000 # Higher can result in better quality learning at expense of longer learning times
+    numEpochs = 500 # Higher can result in better quality learning at expense of longer learning times
 
     # Initialize Q-table with all zeros
     qTable = numpy.zeros((13 * 13, len(actions))) # Total number of (13 * 13) = 169 states in the table, 4 actions (UP, DOWN, LEFT, RIGHT)
