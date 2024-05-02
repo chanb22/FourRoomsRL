@@ -1,3 +1,8 @@
+# Scenario 2 - collect 3 packages in any order
+# CSC3022F ML Assignment 2
+# Channing Bellamy (BLLCHA013)
+# 2 May 2024
+
 from FourRooms import FourRooms
 import numpy
 import random
