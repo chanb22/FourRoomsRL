@@ -20,7 +20,6 @@ def main():
     fourRoomsObj = FourRooms('rgb', isStochastic)
 
     # Tuples containing all the grid types and valid actions
-    gridTypes = ('EMPTY', 'RED', 'GREEN', 'BLUE')
     actions = ('UP', 'DOWN', 'LEFT', 'RIGHT')
 
     # Parameters for RL Q-learning algorithm
