@@ -60,8 +60,8 @@ def main():
             if isTerminal and (packagesRemaining == 0):
                 reward = 1 # result success, give reward for reinforcement learning
             elif (gridType > 0) and not (gridType in packagesCollected) and not isTerminal:
-                reward = 0.1
-                packagesCollected.append(gridType)
+                reward = 0.1 # collected package that we haven't collected before, small reward since we are not completely done yet
+                packagesCollected.append(gridType) # remember that we collected this package so we don't reward for it again
             else:
                 reward = 0 # result fail, don't reward
 
