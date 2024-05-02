@@ -16,8 +16,8 @@ def main():
     else:
         print("Using non-stochastic behaviour.")
 
-    # Create FourRooms Object (multi for Scenario2, pass stochastic value)
-    fourRoomsObj = FourRooms('multi', isStochastic)
+    # Create FourRooms Object (rgb for Scenario3, pass stochastic value)
+    fourRoomsObj = FourRooms('rgb', isStochastic)
 
     # Tuples containing all the grid types and valid actions
     gridTypes = ('EMPTY', 'RED', 'GREEN', 'BLUE')
@@ -57,7 +57,6 @@ def main():
                 action = random.randint(0, (len(actions) - 1)) # Explore instead (take random action)
 
             gridType, newPos, packagesRemaining, isTerminal = fourRoomsObj.takeAction(action) # Perform the action
-            #print("Agent took {0} action and moved to {1} of type {2}".format (actions[action], newPos, gridTypes[gridType]))
 
             if isTerminal and (packagesRemaining == 0):
                 reward = 1 # result success, give reward for reinforcement learning
