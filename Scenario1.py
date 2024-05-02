@@ -20,10 +20,10 @@ def main():
     gridTypes = ('EMPTY', 'RED', 'GREEN', 'BLUE')
     actions = ('UP', 'DOWN', 'LEFT', 'RIGHT')
 
-    learningRate = 0.05
-    discountFactor = 0.95
-    explorationRate = 0.2
-    numEpochs = 10000
+    learningRate = 0.2
+    discountFactor = 0.8
+    explorationRate = 0.1
+    numEpochs = 1000
 
     qTable = numpy.zeros((13 * 13, len(actions)))
 
