@@ -38,7 +38,7 @@ def main():
         isTerminal = False
 
         while not isTerminal:
-            if (random.random() > explorationRate):
+            if (random.random() > explorationRate) and (numpy.all(qTable[state]) != 0):
                 action = numpy.argmax(qTable[state])
             else:
                 action = random.randint(0, (len(actions) - 1))
