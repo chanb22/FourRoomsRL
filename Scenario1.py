@@ -19,8 +19,7 @@ def main():
     # Create FourRooms Object (simple for Scenario1, pass stochastic value)
     fourRoomsObj = FourRooms('simple', isStochastic)
 
-    # Tuples containing all the grid types and valid actions
-    gridTypes = ('EMPTY', 'RED', 'GREEN', 'BLUE')
+    # Tuple containing valid actions
     actions = ('UP', 'DOWN', 'LEFT', 'RIGHT')
 
     # Parameters for RL Q-learning algorithm
