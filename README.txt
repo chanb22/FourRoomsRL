@@ -8,7 +8,7 @@ This program requires Python 3 (tested on Python 3.12.3) with numpy and matplotl
 The provided Makefile attempts to set up a Python virtual environment (venv) in the working directory and install the dependencies listed in requirements.txt.
 
 To create a Python virtual environment, run "make" in this directory.
-To delete the Python virtual environment named .venv, run "make clean" in this directory.
+To delete the Python virtual environment named ".venv", run "make clean" in this directory.
 
 Please note that Python must be invoked inside the virtual environment.
 Either run ".venv/bin/python3 <name-of-script.py>" in this directory, or source the activation script in your shell "source .venv/bin/activate" which should put your shell inside the virtual environment.
