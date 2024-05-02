@@ -44,6 +44,7 @@ def main():
         fourRoomsObj.newEpoch() # Start a new learning epoch
         state = positionToState(fourRoomsObj.getPosition()) # Get the current state
         isTerminal = False
+        packagesCollected = []
 
         # Loop and learn in this epoch until terminal condition reached
         while not isTerminal:
@@ -60,6 +61,9 @@ def main():
 
             if isTerminal:
                 reward = 1 # result success, give reward for reinforcement learning
+            elif (gridType > 0) and not (gridType in packagesCollected):
+                reward = 0.1
+                packagesCollected.append(gridType)
             else:
                 reward = 0 # result fail, don't reward
 
