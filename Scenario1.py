@@ -50,13 +50,12 @@ def main():
             # Decide which action to take (UP, DOWN, LEFT, or RIGHT)
             # Balance exploration/exploitation according to explorationRate
             # Don't exploit if the exploitation knowledge for the current state is useless (all actions = 0), explore instead
-            if (random.random() > explorationRate) and (numpy.all(qTable[state]) != 0):
+            if (random.random() > explorationRate) and not (numpy.all(qTable[state]) == 0):
                 action = numpy.argmax(qTable[state]) # Exploit knowledge (choose what it thinks is the best action)
             else:
                 action = random.randint(0, (len(actions) - 1)) # Explore instead (take random action)
 
             gridType, newPos, packagesRemaining, isTerminal = fourRoomsObj.takeAction(action) # Perform the action
-            print("Agent took {0} action and moved to {1} of type {2}".format (actions[action], newPos, gridTypes[gridType]))
 
             if isTerminal:
                 reward = 1 # result success, give reward for reinforcement learning
@@ -72,7 +71,7 @@ def main():
 
             state = nextState # update the state to the new current state
 
-        print("Finished epoch {0}".format(epoch + 1))
+        print("Finished epoch {0} of {1}".format(epoch + 1, numEpochs))
 
     # Show Path
     fourRoomsObj.showPath(-1)
