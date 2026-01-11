@@ -3,12 +3,11 @@ Channing Bellamy (BLLCHA013)
 2 May 2024
 ------------------------------
 
+Reinforcement learning with Q-learning algorithm for the Four Rooms problem.
+
 This program requires Python 3 (tested on Python 3.12.3) with numpy and matplotlib.
 
 The provided Makefile attempts to set up a Python virtual environment (venv) in the working directory and install the dependencies listed in requirements.txt.
------------------------------------------------------------------------------------------------------------
-NOTE: A functioning venv cannot be created successfully on Nightmare due to ensurepip not being installed.
------------------------------------------------------------------------------------------------------------
 
 To create a Python virtual environment, run "make" in this directory.
 To delete the Python virtual environment named ".venv", run "make clean" in this directory.
